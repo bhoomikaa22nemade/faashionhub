@@ -1,0 +1,166 @@
+/* 🌸 Page Container */
+.product-container {
+  text-align: center;
+  padding: 40px 5%;
+  background-color: #fffaf5;
+  font-family: "Georgia", serif;
+}
+
+/* 🌸 Title */
+.product-container h2 {
+  color: #b68a6e;
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+}
+
+/* 🌸 Filter Buttons */
+.filter-buttons {
+  margin-bottom: 2rem;
+}
+
+.filter-buttons button {
+  background-color: #f3e2d3;
+  border: none;
+  padding: 10px 25px;
+  margin: 0 10px;
+  border-radius: 25px;
+  font-size: 1rem;
+  font-family: "Georgia", serif;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+  color: #6b4e3d;
+  font-weight: 600;
+}
+
+.filter-buttons button.active {
+  background-color: #b68a6e;
+  color: white;
+}
+
+.filter-buttons button:hover {
+  background-color: #a77b5e;
+  color: white;
+}
+
+/* 🌸 Product Grid — 3x2 Layout */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+  justify-items: center;
+  align-items: start;
+  margin-top: 2rem;
+}
+
+@media (max-width: 1024px) {
+  .product-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .product-grid {
+    grid-template-columns: repeat(1, 1fr);
+  }
+}
+
+/* 🌸 Product Card */
+.product-card {
+  background-color: #ffffff;
+  border-radius: 25px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+  padding: 1.5rem;
+  width: 300px;
+  text-align: center;
+  transition: all 0.3s ease-in-out;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  position: relative;
+}
+
+.product-card:hover {
+  transform: translateY(-10px);
+}
+
+/* 🌸 Image Container (to lift image up a bit) */
+.product-card img {
+  width: 100%;
+  height: 310px;
+  border-radius: 18px;
+  object-fit: cover;
+  object-position: center top; /* moves image slightly upward */
+  display: block;
+  margin: 0 auto;
+  margin-top: -10px; /* lift image slightly upward */
+  transition: transform 0.4s ease;
+}
+
+.product-card img:hover {
+  transform: scale(1.03);
+}
+
+/* 🌸 Product Name */
+.product-card h3 {
+  font-family: "Georgia", serif;
+  font-size: 1.1rem;
+  color: #3a2d24;
+  margin-top: 15px;
+  font-weight: 600;
+}
+
+/* 🌸 Price */
+.product-card p {
+  color: #b68a6e;
+  font-weight: 700;
+  margin-top: 5px;
+}
+
+/* 🌸 Add to Cart Button */
+.product-card button {
+  background: #b68a6e;
+  color: #fff;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 30px;
+  font-family: "Georgia", serif;
+  font-weight: 600;
+  transition: all 0.3s ease-in-out;
+  margin-top: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.product-card button:hover {
+  background: #9a6f54;
+  transform: scale(1.08);
+}
+
+/* 🌸 No Products Message */
+.no-products {
+  grid-column: 1 / -1;
+  color: #a77b5e;
+  font-size: 1.1rem;
+  font-weight: 500;
+  margin-top: 2rem;
+}
+
+/* ✨ Smooth Fade-In Animation for Category Change */
+.product-grid {
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+

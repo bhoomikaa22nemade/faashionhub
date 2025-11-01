@@ -1,0 +1,535 @@
+
+
+/* 🌸 GLOBAL STYLES */
+body {
+  margin: 0;
+  font-family: Georgia, serif;
+  background-color: #ffffff;
+  color: #5d5d5d;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4 {
+  font-family: Georgia, serif;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  outline: none;
+  font-family: Georgia, serif;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* 🌸 NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 60px;
+  background-color: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo {
+  font-family: "Georgia", serif;
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #b8997d;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+
+.logo:hover {
+  color: #a77b5e;
+}
+
+/* 🌸 Nav Links - Matching "Fashion Hub" Logo */
+.nav-links a {
+  font-family: "Georgia", serif;
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: rgb(26, 25, 24); /* same soft brown tone as the logo */
+  text-decoration: none;
+  margin: 0 25px;
+  transition: all 0.3s ease-in-out;
+}
+
+.nav-links a:hover {
+  color: #b8997d; /* slightly darker on hover */
+  transform: scale(1.05);
+}
+
+
+.nav-links a:hover {
+  color: #a77b5e;
+}
+
+/* 🛍 RESPONSIVE NAVBAR */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    padding: 10px 20px;
+  }
+  .nav-links {
+    margin-top: 10px;
+  }
+  .nav-links a {
+    margin: 5px 10px;
+  }
+}
+
+/* 🌸 MOVING SALE BANNER */
+.banner {
+  background-color: #6e5c48; /* peach-brown tone */
+  color: #ffffff;
+  text-align: center;
+  font-size: 1.2rem;
+  font-weight: 600;
+  overflow: hidden;
+  height: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.banner h2 {
+  display: inline-block;
+  position: absolute;
+  animation: moveText 10s linear infinite;
+}
+
+@keyframes moveText {
+  0% {
+    transform: translateX(100%);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+
+/* 🌸 CAROUSEL */
+.carousel {
+  margin-top: -98px;
+  padding: 0;
+  width: 100%;
+}
+
+.carousel-img {
+  width: 100%;
+  height: 100vh;
+  object-fit: cover;
+  border-radius: 0;
+}
+
+.carousel-caption {
+  background: rgba(0, 0, 0, 0.4);
+  border-radius: 10px;
+  padding: 1rem;
+}
+
+.carousel-caption h5 {
+  font-size: 1.5rem;
+  color: #ffffff;
+}
+
+.carousel-caption p {
+  color: #fff6f0;
+  font-size: 1rem;
+}
+
+
+.about-section {
+  text-align: center;
+  padding: 80px 15%;
+  background-color: #fff;
+  color: #4e3a2b;
+  font-family: 'Georgia', serif;
+}
+
+.about-section h2 {
+  font-family: 'Georgia', serif;
+  color: #b8997d;
+  font-size: 1.9rem;
+  font-weight: 700;
+  margin-bottom: 25px;
+  letter-spacing: 1.5px;
+  
+}
+
+.about-section p {
+  font-size: 1.1rem;
+  line-height: 1.9;
+  font-family: 'Georgia', serif;
+  color: #5a4634;
+}
+
+
+/* 🌸 OFFER SECTION */
+.offer-section {
+  background-color: #c9a78f;
+  text-align: center;
+  color: white;
+  padding: 70px 20px;
+  border-radius: 25px;
+  width: 80%;
+  margin: 40px auto;
+}
+
+.offer-section h2 {
+  font-family: "Georgia", serif;
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.shop-btn {
+  background-color: #fff;
+  color: #b8997d;
+  padding: 10px 25px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: 600;
+  display: inline-block;
+  margin-top: 15px;
+  transition: 0.3s;
+}
+
+.shop-btn:hover {
+  background-color: #b8997d;
+  color: #fff;
+}
+
+/* 🌸 FOOTER */
+.footer {
+  background-color: #ffffff;
+  color: #3c3c3c;
+  text-align: center;
+  padding: 2rem 1rem;
+  margin-top: 3rem;
+  border-top: 2px solid #C9A891;
+}
+
+.footer h3 {
+  color: #C9A891;
+  margin-bottom: 0.5rem;
+}
+
+.footer-links {
+  margin: 1rem 0;
+}
+
+.footer-links a {
+  margin: 0 10px;
+  color: #3c3c3c;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.footer-links a:hover {
+  color: #C9A891;
+}
+
+.footer-copy {
+  font-size: 0.9rem;
+  color: #666;
+}
+
+/* 🌸 Moving Advertisement Banner — Home Page Only */
+.advertise-banner {
+  background-color: #6e5c48; /* warm brown tone */
+  color: #ffffff;
+  width: 100%;
+  height: 50px; /* increased height */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  position: relative;
+  z-index: 99;
+  border-bottom: 2px solid #c9a891;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+/* 🌸 Moving container */
+.scrolling-text {
+  position: absolute;
+  white-space: nowrap;
+  will-change: transform;
+  animation: scroll-right-to-left 12s linear infinite;
+}
+
+/* 🌸 Text style */
+.advertise-banner h2 {
+  font-size: 1.1rem;
+  font-family: "Georgia", serif;
+  font-weight: 700;
+  color: #fff;
+  letter-spacing: 1px;
+  margin: 0;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+/* 🌸 Keyframes: right → left smooth scrolling */
+@keyframes scroll-right-to-left {
+  0% {
+    transform: translateX(100%);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+
+/* 🌸 Optional: Pause on hover */
+.advertise-banner:hover .scrolling-text {
+  animation-play-state: paused;
+}
+
+/* 🌸 Responsive adjustments */
+@media (max-width: 768px) {
+  .advertise-banner {
+    height: 55px;
+  }
+
+  .advertise-banner h2 {
+    font-size: 1.1rem;
+  }
+
+  .scrolling-text {
+    animation: scroll-right-to-left 10s linear infinite;
+  }
+}
+
+
+
+/* 🌸 Quantity Control */
+.quantity-control {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.quantity-control button {
+  background-color: #c9a78f;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 28px;
+  height: 28px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.quantity-control button:hover {
+  background-color: #b08b73;
+}
+
+/* 🌸 Checkout Form */
+.checkout-form {
+  margin-top: 3rem;
+  background-color: #fff9f5;
+  padding: 2rem;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  text-align: left;
+  width: 60%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.checkout-form h3 {
+  text-align: center;
+  color: #b8997d;
+  margin-bottom: 1rem;
+}
+
+.checkout-form input,
+.checkout-form textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border: 1px solid #d8c2aa;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-family: Georgia, serif;
+}
+
+.checkout-form textarea {
+  height: 80px;
+  resize: none;
+}
+
+.address-row {
+  display: flex;
+  gap: 10px;
+}
+
+.payment-options {
+  margin: 15px 0;
+}
+
+.payment-options label {
+  display: block;
+  margin-bottom: 8px;
+  color: #5a4634;
+  font-weight: 500;
+}
+
+.checkout-btn {
+  display: block;
+  margin: 20px auto 0;
+  background-color: #b8997d;
+  color: #fff;
+  padding: 12px 30px;
+  border: none;
+  border-radius: 25px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.checkout-btn:hover {
+  background-color: #a3836b;
+}
+
+
+.ad-image-section {
+  width: 100%;
+  text-align: center;
+  margin: 60px 0;
+}
+
+.ad-banner-img {
+  width: 85%;
+  height: auto;
+  border-radius: 25px;
+  display: block;
+  margin: 0 auto;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.5s ease;
+}
+
+.ad-banner-img:hover {
+  transform: scale(1.02);
+}
+
+
+/* 🌸 Social Icons (Bootstrap Icons) */
+.social-icons {
+  margin: 1.2rem 0;
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+}
+
+.social-icons a {
+  font-size: 1.6rem;
+  color: #b8997d;
+  transition: all 0.3s ease;
+}
+
+.social-icons a:hover {
+  color: #a77b5e;
+  transform: scale(1.15);
+}
+
+
+/* 🌸 3-COLUMN FOOTER */
+.footer {
+  background-color: #fff;
+  color: #4b3b2c;
+  padding: 2.5rem 5%;
+  border-top: 2px solid #c9a891;
+  font-family: "Georgia", serif;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  text-align: center;
+  gap: 2rem;
+}
+
+/* Left - Social Icons */
+.footer-right a {
+  font-size: 1.6rem;
+  color: #b8997d;
+  margin: 0 10px;
+  transition: all 0.3s ease;
+}
+
+.footer-right a:hover {
+  color: #a77b5e;
+  transform: scale(1.15);
+}
+
+/* Center - Copyright */
+.footer-center p {
+  font-size: 1rem;
+  color: #7d6a57;
+  margin: 0;
+  font-weight: 500;
+
+}
+
+/* Right - Address / Contact / Email */
+.footer-left {
+  text-align: right;
+}
+
+.footer-left p {
+  margin: 3px 0;
+  font-size: 0.95rem;
+  color: #5a4634;
+}
+
+.footer-left i {
+  color: #b8997d;
+  margin-right: 8px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .footer-left {
+    text-align: center;
+  }
+}
+
+/* 🌸 ADD TO CART BUTTON — Modern Peach Brown Style */
+.product-card button {
+  background-color: #644a39; /* soft brown-peach */
+  color: #ffffff;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 25px;
+  font-size: 1rem;
+  font-family: "Georgia", serif;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.15);
+}
+
+.product-card button:hover {
+  background-color: #9c7357; /* darker brown shade */
+  transform: scale(1.08);
+  box-shadow: 0 5px 12px rgba(0, 0, 0, 0.25);
+}

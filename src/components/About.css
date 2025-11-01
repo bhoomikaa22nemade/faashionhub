@@ -1,0 +1,152 @@
+/* 🌸 MAIN CONTAINER */
+.about-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 60px 20px;
+  background-color: #fffaf5; /* warm background */
+  font-family: "Georgia", serif;
+}
+
+/* 🌸 ABOUT CARD BOX */
+.about-box {
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 50px 60px;
+  max-width: 900px;
+  width: 100%;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+  line-height: 1.8;
+  color: #3c2f25;
+  transition: all 0.4s ease;
+}
+
+/* Subtle lift on hover */
+.about-box:hover {
+  transform: translateY(-5px);
+}
+
+/* 🌸 MAIN HEADING */
+.about-box h1 {
+  font-size: 2.4rem;
+  font-weight: 700;
+  color: #3c2f25;
+  margin-bottom: 15px;
+  border-bottom: 3px solid #b68a6e;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+.about-box h1 span {
+  color: #b68a6e;
+}
+
+/* 🌸 SUBHEADING */
+.about-box h2 {
+  font-size: 1.6rem;
+  color: #b68a6e;
+  margin-top: 35px;
+  margin-bottom: 12px;
+  font-weight: 600;
+}
+
+/* 🌸 INTRO TEXT */
+.intro {
+  font-size: 1.1rem;
+  color: #4e3a2b;
+  margin-top: 10px;
+  margin-bottom: 25px;
+  line-height: 1.8;
+}
+
+/* 🌸 DIVIDER LINE */
+.divider {
+  border: none;
+  height: 2px;
+  background-color: #e7d3c4;
+  margin: 25px 0;
+}
+
+/* 🌸 PARAGRAPH TEXT */
+.about-box p {
+  font-size: 1rem;
+  color: #3f2f25;
+  margin-bottom: 10px;
+  line-height: 1.8;
+}
+
+.about-box p strong {
+  color: #3c2f25;
+  font-weight: 600;
+}
+
+/* 🌸 LIST STYLING */
+.about-box ul {
+  list-style-type: disc;
+  margin-left: 25px;
+  margin-top: 10px;
+  margin-bottom: 20px;
+  color: #4e3a2b;
+}
+
+.about-box li {
+  margin-bottom: 8px;
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+/* 🌸 LINKS */
+.about-box p a {
+  color: #b68a6e;
+  text-decoration: none;
+  transition: color 0.3s ease;
+  font-weight: 500;
+}
+
+.about-box p a:hover {
+  color: #9a6f54;
+  text-decoration: underline;
+}
+
+/* 🌸 CONTACT SECTION */
+.about-box p:last-child {
+  margin-top: 15px;
+  line-height: 1.7;
+}
+
+/* 🌸 RESPONSIVE STYLES */
+@media (max-width: 768px) {
+  .about-box {
+    padding: 35px 25px;
+  }
+
+  .about-box h1 {
+    font-size: 2rem;
+  }
+
+  .about-box h2 {
+    font-size: 1.3rem;
+  }
+
+  .about-box p,
+  .about-box li {
+    font-size: 0.95rem;
+  }
+}
+
+/* 🌸 ANIMATION (optional, smooth fade-in) */
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.about-box {
+  animation: fadeIn 1s ease-in-out;
+}
+
